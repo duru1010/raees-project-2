@@ -1,8 +1,7 @@
 export const COMPANY_INFO = {
   name: "RaeesRoyal Pvt. Ltd.",
   tagline: "Real Estate • Re-Development • Interior Design • Property Management",
-  phonePrimary: "+91 93592 85479",
-  phoneSecondary: "+91 87567 89029",
+
   emails: ["care@raeesroyal.com", "ethics@raeesroyal.com", "info@raeesroyal.com"],
   address:
     "16th Vasantika Apartment, Opp. Yena Bungalow, Jijau Masaheb Marg, near Abhyudaya Bank, Kothrud, Pune, Maharashtra 411038",

@@ -442,12 +442,12 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
               <p className="font-semibold text-[#731A15] dark:text-amber-300 uppercase tracking-wider text-xs">
                 Direct Desk & Mode
               </p>
-              <div className="flex items-center gap-2">
+              {/* <div className="flex items-center gap-2">
                 <Phone className="w-4 h-4 text-[#9B7B34]" />
                 <span>
                   {COMPANY_INFO.phonePrimary} / {COMPANY_INFO.phoneSecondary}
                 </span>
-              </div>
+              </div> */}
               <div className="flex items-start gap-2">
                 <Mail className="w-4 h-4 text-[#9B7B34] shrink-0 mt-0.5" />
                 <span>{COMPANY_INFO.emails.join(" • ")}</span>

@@ -597,13 +597,7 @@ export function Navbar({
             <Sparkles className="w-3.5 h-3.5 text-amber-300 shrink-0" />
             <span>{COMPANY_INFO.tagline}</span>
           </div>
-          <a
-            href={`tel:${COMPANY_INFO.phonePrimary.replace(/\s+/g, "")}`}
-            className="inline-flex items-center gap-1.5 font-medium hover:text-amber-300 transition-colors"
-          >
-            <Phone className="w-3.5 h-3.5" />
-            {COMPANY_INFO.phonePrimary} / {COMPANY_INFO.phoneSecondary}
-          </a>
+         
         </div>
       </div>
 
