@@ -299,12 +299,12 @@ export function PropertyShowcase({ onInquire }: { onInquire?: (title: string) =>
                   <p className="font-semibold text-[#1E1916]">{COMPANY_INFO.name}</p>
                   <p>{COMPANY_INFO.address}</p>
                   <div className="flex flex-wrap gap-4 pt-1">
-                    <a
+                    {/* <a
                       href={`tel:${COMPANY_INFO.phonePrimary.replace(/\s+/g, "")}`}
                       className="inline-flex items-center gap-1.5 text-[#731A15] font-medium"
                     >
                       <Phone className="w-4 h-4" /> {COMPANY_INFO.phonePrimary}
-                    </a>
+                    </a> */}
                     <a
                       href={`mailto:${COMPANY_INFO.emails[0]}`}
                       className="inline-flex items-center gap-1.5 text-[#731A15] font-medium"

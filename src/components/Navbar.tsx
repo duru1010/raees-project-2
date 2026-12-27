@@ -719,12 +719,12 @@ export function Navbar({
             >
               {theme === "light" ? <Moon className="w-4 h-4" /> : <Sun className="w-4 h-4" />}
             </button>
-            <Link
+            {/* <Link
               href="/post-property"
               className="px-3.5 py-2.5 rounded-xl text-sm font-medium border border-[#9B7B34]/45 text-[#731A15] dark:text-amber-300 hover:bg-[#FAF7F2] dark:hover:bg-amber-600/10 transition"
             >
               Listing Page
-            </Link>
+            </Link> */}
             <button
               type="button"
               onClick={onOpenPostModal}
@@ -832,13 +832,13 @@ export function Navbar({
                     </Link>
                   );
                 })}
-                <Link
+                {/* <Link
                   href="/post-property"
                   onClick={() => setOpen(false)}
                   className="py-2.5 px-3 rounded-lg border border-[#9B7B34]/40 text-center font-medium mt-1"
                 >
                   Open Post Property Page
-                </Link>
+                </Link> */}
                 <button
                   type="button"
                   onClick={() => {

@@ -58,12 +58,12 @@ export default function PropertyManagementPage() {
           >
             Book Appointment <ArrowRight className="w-4 h-4" />
           </Link>
-          <a
+          {/* <a
             href={`tel:${COMPANY_INFO.phonePrimary.replace(/\s+/g, "")}`}
             className="inline-flex items-center gap-2 px-6 py-3 rounded-xl border border-[#9B7B34]/40 bg-[#FAF7F2] text-[#731A15] font-semibold"
           >
             <Phone className="w-4 h-4" /> {COMPANY_INFO.phonePrimary}
-          </a>
+          </a> */}
         </div>
       </section>
 

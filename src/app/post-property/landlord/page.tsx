@@ -98,14 +98,7 @@ export default function PostPropertyLandlordPage() {
               <span>Invoice &amp; rental record tracking</span>
             </li>
           </ul>
-          <div className="pt-3">
-            <a
-              href={`tel:${COMPANY_INFO.phonePrimary.replace(/\s+/g, "")}`}
-              className="inline-flex items-center gap-2 text-sm font-semibold text-[#F4E6C8] hover:underline"
-            >
-              <Phone className="w-4 h-4" /> {COMPANY_INFO.phonePrimary}
-            </a>
-          </div>
+          
         </div>
 
         <div className="lg:col-span-2 rounded-3xl bg-white border border-[#9B7B34]/25 p-8 shadow-sm">

@@ -65,12 +65,12 @@ export function ContactSection({ defaultSubject = "" }: { defaultSubject?: strin
               <MapPin className="w-5 h-5 text-[#731A15] shrink-0" />
               <span>{COMPANY_INFO.address}</span>
             </div>
-            <div className="flex gap-3">
+            {/* <div className="flex gap-3">
               <Phone className="w-5 h-5 text-[#731A15] shrink-0" />
               <span>
                 {COMPANY_INFO.phonePrimary} / {COMPANY_INFO.phoneSecondary}
               </span>
-            </div>
+            </div> */}
             <div className="flex gap-3">
               <Mail className="w-5 h-5 text-[#731A15] shrink-0" />
               <span>{COMPANY_INFO.emails.join(" • ")}</span>

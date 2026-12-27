@@ -100,12 +100,12 @@ export default function PostPropertyTenantPage() {
             </li>
           </ul>
           <div className="pt-3">
-            <a
+            {/* <a
               href={`tel:${COMPANY_INFO.phonePrimary.replace(/\s+/g, "")}`}
               className="inline-flex items-center gap-2 text-sm font-semibold text-[#F4E6C8] hover:underline"
             >
               <Phone className="w-4 h-4" /> {COMPANY_INFO.phonePrimary}
-            </a>
+            </a> */}
           </div>
         </div>
 
